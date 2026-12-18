@@ -1,0 +1,6 @@
+{
+  "name": "TeleGlass — 24h Python Telegram Bot Host",
+  "description": "Liquid Glass hosting console for running Python and text-configured Telegram bots in renewable 24-hour sessions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
